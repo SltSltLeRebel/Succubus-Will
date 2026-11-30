@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Succubus_will</title>
+    <link rel="stylesheet" href="index.css" />
+    <script src="sources/index.js" type="module" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Gloock&family=Montserrat:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="app-header">
+      <h1>Succubus Will</h1>
+    </header>
+    <main class="app">
+      <section class="player-controls" aria-labelledby="player-title">
+        <h2 id="player-title">Liste des joueurs</h2>
+
+        <form id="add_player" class="player-form">
+          <label for="player_name">Nom du joueur</label>
+          <div class="player-form__actions">
+            <input
+              type="text"
+              id="player_name"
+              name="player_name"
+              autocomplete="off"
+              required
+            />
+            <button
+              type="submit"
+              id="add_player_btn"
+              aria-label="Ajouter le joueur"
+            >
+              ➕
+            </button>
+          </div>
+        </form>
+
+        <div id="players_table_component"></div>
+      </section>
+
+      <div
+        id="selected_player_display"
+        class="selected-player"
+        role="status"
+        aria-live="polite"
+        hidden
+      >
+        <p>Joueur sélectionné</p>
+        <strong id="selected_player_name"></strong>
+        <div class="selected-player__actions">
+          <button type="button" id="reroll_player_btn">Rejouer 🎲</button>
+          <button type="button" id="show_players_btn">Afficher la liste</button>
+        </div>
+      </div>
+
+      <button
+        type="button"
+        id="background_sound_toggle"
+        class="sound-toggle"
+        aria-label="Activer le son d'ambiance"
+        aria-pressed="false"
+      >
+        🔇
+      </button>
+    </main>
+  </body>
+</html>
